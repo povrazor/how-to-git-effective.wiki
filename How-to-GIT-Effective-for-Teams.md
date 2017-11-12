@@ -1,10 +1,4 @@
-Using GIT is one thing. There are plenty of references for this.
-
-```
-Insert References Here
-```
-
-However, to use GIT Effectively in a team, I highly recommend adopting these practices.
+To use GIT Effectively in a team, I highly recommend adopting these practices.
 
 1. 3 Repositories
 1. Branch Constantly
