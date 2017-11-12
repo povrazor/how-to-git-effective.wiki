@@ -4,8 +4,21 @@ To use GIT Effectively in a team, I highly recommend adopting these practices.
 1. Branch Constantly
 
 # 3 Repositories
-As soon as a project crosses the line from solo project to a project with contributors, you should switch to 
+Often when you begin a project, you have a 2 repository setup.
 
+```
+insert diagram of the 2 repositories
+```
+
+This is a perfectly acceptable way
+
+```
+diagram of multiple computers as clients of the repository
+```
+
+However, as soon as a project crosses the line from solo project to a project with other contributors, you should switch to a 3 repository configuration.
+
+## The 3 Repositories
 ```
 NOTE: These need better names
 ```
