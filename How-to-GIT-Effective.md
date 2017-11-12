@@ -1,8 +1,13 @@
-Insert References Here
-```
+This article contains general practices that will help you get comfortable with GIT. These other articles are recommended for users looking for specific advice depending on what you're doing.
 
-However, to use GIT Effectively, I highly recommend adopting these practices.
+* [How to GIT Effective for Teams](How-to-GIT-Effective-for-Teams)
+* [How to GIT Effective Solo](How-to-GIT-Effective-Solo)
+* [How to GIT Effective for Artists](How-to-GIT-Effective-for-Artists)
 
-1. ???
+# How to GIT Effective
 
-The point of this article is things that all GIT users should know (solo and team)
+1. Learn GIT
+2. Print a reference card
+3. ???
+
+The point of this article is things that all GIT users should know.
