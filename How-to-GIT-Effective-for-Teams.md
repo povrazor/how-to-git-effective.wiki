@@ -19,7 +19,7 @@ This is a perfectly acceptable way to run a solo project. If you have multiple P
 diagram of multiple computers as clients of the repository
 ```
 
-However, as soon as a project crosses the line from solo project to a project with contributors, you should immediately switch to a 3 repository configuration.
+However, as soon as a project crosses the line from solo project to a project with contributors, you should immediately switch to a 3 repository configuration. (Appendix A)
 
 ## The 3 Repositories
 ```
@@ -44,3 +44,6 @@ Diagram showing:
 
 
 # Branch Constantly
+
+# Appendix A: Migrating a Solo repo to Team repo
+brief, and point to a github article on it
